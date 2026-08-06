@@ -91,13 +91,19 @@ console.log(hasAllEvenNumber);
 
 //forEach method
 const forEachNumber = digits.forEach((num) => {
-    console.log(num);
+  console.log(num);
 });
 
 //reduce method
 const nums = [700, 300, 500, 1000, 2000];
-const sum = nums.reduce((accumulator, currentValue) => accumulator + currentValue, 0);
+const sum = nums.reduce(
+  (accumulator, currentValue) => accumulator + currentValue,
+  0,
+);
 console.log(sum);
 
-const multiply = nums.reduce((accumulator, currentValue) => accumulator * currentValue, 1);
+const multiply = nums.reduce(
+  (accumulator, currentValue) => accumulator * currentValue,
+  1,
+);
 console.log(multiply);
